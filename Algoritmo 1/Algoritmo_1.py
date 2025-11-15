@@ -13,4 +13,4 @@ cantidad_letras = len(palabra_ingresada)
 
 #Paso 3: Mostrar al ususario el resultado
 
-print("lapalabra ingresada tiene", cantidad_letras, "letras")
+print("La palabra ingresada tiene", cantidad_letras, "letras")
